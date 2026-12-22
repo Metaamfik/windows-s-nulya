@@ -30,6 +30,7 @@
       </label>
 
       <nav class="nav" aria-label="Основная навигация">
+        <a href="#video">Видео</a>
         <a href="#about">Обо мне</a>
         <a href="#consult">Консультация</a>
         <a href="#cycles">Программа</a>
@@ -86,6 +87,110 @@
           <span class="float-badge float-badge--one">Без потери данных</span>
           <span class="float-badge float-badge--two">Официальный образ Microsoft</span>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= VIDEO ================= -->
+    <section class="section section--tint section--video" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Видео</p>
+          <h2 id="video-title">О консультации — за 30 секунд</h2>
+          <p class="lead">
+            Короткий ролик с голосом цифрового куратора: зачем нужна консультация
+            «Установка Windows с нуля», что входит в пять циклов и как записаться.
+          </p>
+        </div>
+
+        <div class="promo-layout">
+          <figure class="promo-player">
+            <video
+              class="promo-video"
+              controls
+              playsinline
+              preload="none"
+              poster="assets/poster.jpg"
+              width="1920"
+              height="1080"
+              aria-label="Рекламный ролик консультации «Установка Windows с нуля» (16:9)"
+            >
+              <source src="assets/ad.mp4" type="video/mp4">
+              Ваш браузер не поддерживает встроенное видео.
+              <a href="assets/ad.mp4">Скачать ролик (MP4, 16:9)</a>.
+            </video>
+            <figcaption>
+              <span>16:9 · 1920×1080 · 30 секунд · со звуком</span>
+              <a href="assets/ad.mp4" download>Скачать MP4</a>
+            </figcaption>
+          </figure>
+
+          <aside class="promo-side" aria-label="Что в ролике">
+            <h3>В ролике</h3>
+            <ul class="promo-points">
+              <li>
+                <span class="promo-num">01</span>
+                <p>Главный риск переустановки — потерять файлы, а не «сложность».</p>
+              </li>
+              <li>
+                <span class="promo-num">02</span>
+                <p>Пять циклов: копия данных, загрузочная флешка, BIOS и UEFI, установка и первый запуск.</p>
+              </li>
+              <li>
+                <span class="promo-num">03</span>
+                <p>Спокойно и по шагам — с проверкой на каждом этапе, онлайн или офлайн.</p>
+              </li>
+              <li>
+                <span class="promo-num">04</span>
+                <p>Как записаться: Telegram <strong>@Metaamfik</strong> или QR-код на сайте.</p>
+              </li>
+            </ul>
+            <div class="promo-actions">
+              <a class="btn" href="#contact">Записаться на консультацию</a>
+              <a class="btn btn--ghost" href="#video-vertical">Версия 9:16 для Reels</a>
+            </div>
+          </aside>
+        </div>
+
+        <details class="promo-vertical" id="video-vertical">
+          <summary>
+            <span>Версия 9:16 для Reels и Shorts</span>
+            <small>1080×1920 · 30 секунд</small>
+          </summary>
+          <div class="promo-vertical-body">
+            <figure class="promo-phone">
+              <video
+                class="promo-video promo-video--vertical"
+                controls
+                playsinline
+                preload="none"
+                poster="assets/poster-vertical.jpg"
+                width="1080"
+                height="1920"
+                aria-label="Вертикальная версия рекламного ролика для Reels и Shorts (9:16)"
+              >
+                <source src="assets/ad-vertical.mp4" type="video/mp4">
+                Ваш браузер не поддерживает встроенное видео.
+                <a href="assets/ad-vertical.mp4">Скачать вертикальный ролик (MP4, 9:16)</a>.
+              </video>
+            </figure>
+            <div class="promo-vertical-copy">
+              <h3>Для Reels, Shorts и Stories</h3>
+              <p>
+                Та же реклама консультации, собранная под вертикальный экран: крупные титры,
+                пять карточек циклов и QR-код для записи. Ролик озвучен голосом куратора.
+              </p>
+              <ul class="promo-vertical-meta">
+                <li><strong>9:16</strong><span>1080×1920</span></li>
+                <li><strong>30 с</strong><span>30 fps</span></li>
+                <li><strong>MP4</strong><span>H.264 + AAC</span></li>
+              </ul>
+              <div class="promo-actions">
+                <a class="btn" href="assets/ad-vertical.mp4" download>Скачать 9:16</a>
+                <a class="btn btn--ghost" href="assets/ad.mp4" download>Скачать 16:9</a>
+              </div>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -454,6 +559,7 @@
         <img src="assets/logo-lockup.png" alt="Windows с нуля — установка Windows 10 и 11" width="592" height="142">
       </a>
       <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#video">Видео</a>
         <a href="#about">Обо мне</a>
         <a href="#consult">Консультация</a>
         <a href="#cycles">Программа</a>
