@@ -5,11 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Windows с нуля — консультация по установке Windows</title>
   <meta name="description" content="Консультация цифрового куратора: установка Windows 10 и 11 с нуля, по шагам и без потери данных. Пять этапов от подготовки до первого запуска.">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Windows с нуля — консультация по установке Windows">
+  <meta property="og:description" content="Установка Windows 10 и 11 с нуля, по шагам и без потери данных. Пять циклов: подготовка, флешка, BIOS и UEFI, установка, первый запуск.">
+  <meta property="og:url" content="https://metaamfik.github.io/windows-s-nulya/">
+  <meta property="og:image" content="https://metaamfik.github.io/windows-s-nulya/assets/poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -34,6 +43,7 @@
         <a href="#about">Обо мне</a>
         <a href="#consult">Консультация</a>
         <a href="#cycles">Программа</a>
+        <a href="#checklist">Подготовка</a>
         <a href="#faq">Вопросы</a>
         <a class="btn btn--sm" href="#contact">Записаться</a>
       </nav>
@@ -93,7 +103,7 @@
     <!-- ================= VIDEO ================= -->
     <section class="section section--tint section--video" id="video" aria-labelledby="video-title">
       <div class="container">
-        <div class="section-head section-head--center">
+        <div class="section-head section-head--center" data-reveal>
           <p class="eyebrow">Видео</p>
           <h2 id="video-title">О консультации — за 30 секунд</h2>
           <p class="lead">
@@ -102,7 +112,7 @@
           </p>
         </div>
 
-        <div class="promo-layout">
+        <div class="promo-layout" data-reveal>
           <figure class="promo-player">
             <video
               class="promo-video"
@@ -146,64 +156,22 @@
             </ul>
             <div class="promo-actions">
               <a class="btn" href="#contact">Записаться на консультацию</a>
-              <a class="btn btn--ghost" href="#video-vertical">Версия 9:16 для Reels</a>
             </div>
           </aside>
         </div>
-
-        <details class="promo-vertical" id="video-vertical">
-          <summary>
-            <span>Версия 9:16 для Reels и Shorts</span>
-            <small>1080×1920 · 30 секунд</small>
-          </summary>
-          <div class="promo-vertical-body">
-            <figure class="promo-phone">
-              <video
-                class="promo-video promo-video--vertical"
-                controls
-                playsinline
-                preload="none"
-                poster="assets/poster-vertical.jpg"
-                width="1080"
-                height="1920"
-                aria-label="Вертикальная версия рекламного ролика для Reels и Shorts (9:16)"
-              >
-                <source src="assets/ad-vertical.mp4" type="video/mp4">
-                Ваш браузер не поддерживает встроенное видео.
-                <a href="assets/ad-vertical.mp4">Скачать вертикальный ролик (MP4, 9:16)</a>.
-              </video>
-            </figure>
-            <div class="promo-vertical-copy">
-              <h3>Для Reels, Shorts и Stories</h3>
-              <p>
-                Та же реклама консультации, собранная под вертикальный экран: крупные титры,
-                пять карточек циклов и QR-код для записи. Ролик озвучен голосом куратора.
-              </p>
-              <ul class="promo-vertical-meta">
-                <li><strong>9:16</strong><span>1080×1920</span></li>
-                <li><strong>30 с</strong><span>30 fps</span></li>
-                <li><strong>MP4</strong><span>H.264 + AAC</span></li>
-              </ul>
-              <div class="promo-actions">
-                <a class="btn" href="assets/ad-vertical.mp4" download>Скачать 9:16</a>
-                <a class="btn btn--ghost" href="assets/ad.mp4" download>Скачать 16:9</a>
-              </div>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
     <!-- ================= ABOUT ================= -->
     <section class="section" id="about">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <p class="eyebrow">Обо мне</p>
           <h2>Помогаю не бояться переустановки</h2>
           <p class="lead">Объясняю человеческим языком и показываю каждый шаг — без «нажми куда-нибудь».</p>
         </div>
 
-        <div class="about-grid">
+        <div class="about-grid" data-reveal>
           <aside class="profile-card">
             <div class="profile-glow" aria-hidden="true"></div>
             <div class="avatar" aria-hidden="true">И</div>
@@ -253,7 +221,7 @@
     <!-- ================= CONSULTATION ================= -->
     <section class="section section--tint" id="consult">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <p class="eyebrow">Консультация</p>
           <h2>«Установка Windows» — что вас ждёт</h2>
           <p class="lead">
@@ -262,7 +230,7 @@
           </p>
         </div>
 
-        <div class="cards">
+        <div class="cards" data-reveal>
           <article class="card">
             <span class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -305,7 +273,7 @@
           </article>
         </div>
 
-        <div class="note-strip">
+        <div class="note-strip" data-reveal>
           <strong>Что понадобится:</strong>
           <span>компьютер или ноутбук</span>
           <span>флешка от 8 ГБ</span>
@@ -318,13 +286,13 @@
     <!-- ================= CYCLES / TABS ================= -->
     <section class="section" id="cycles">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <p class="eyebrow">Программа</p>
           <h2>Пять циклов консультации</h2>
           <p class="lead">Каждый цикл — отдельная тема с практикой. Переключайте вкладки и смотрите, что разберём.</p>
         </div>
 
-        <div class="cycles" role="group" aria-label="Циклы консультации">
+        <div class="cycles" role="group" aria-label="Циклы консультации" data-reveal>
           <input type="radio" name="cycle" id="c1" class="cycle-radio" checked>
           <input type="radio" name="cycle" id="c2" class="cycle-radio">
           <input type="radio" name="cycle" id="c3" class="cycle-radio">
@@ -484,16 +452,104 @@
       </div>
     </section>
 
+    <!-- ================= CHECKLIST ================= -->
+    <section class="section section--prep" id="checklist" aria-labelledby="checklist-title">
+      <div class="container">
+        <div class="prep-card" data-reveal>
+          <div class="prep-copy">
+            <p class="eyebrow">Подготовка</p>
+            <h2 id="checklist-title">Проверьте, готовы ли вы к установке</h2>
+            <p class="lead">
+              Отметьте то, что уже выполнено. Это не тест — просто способ понять,
+              что подготовить до встречи и о чём спросить куратора.
+            </p>
+            <div class="prep-progress" role="group" aria-label="Готовность к консультации">
+              <div class="prep-progress-head">
+                <span id="prep-status" aria-live="polite">Отметьте то, что уже готово. Это займёт полминуты.</span>
+                <strong id="prep-count">0 / 6</strong>
+              </div>
+              <div class="prep-bar" aria-hidden="true"><span id="prep-bar-fill"></span></div>
+            </div>
+            <div class="prep-actions">
+              <a class="btn" href="#contact">Записаться на консультацию</a>
+            </div>
+            <div class="prep-note">
+              <strong>Если готово не всё — не страшно</strong>
+              <p>Разберёмся вместе: подскажу, где скачать образ, какую флешку выбрать и что сохранить в первую очередь.</p>
+            </div>
+          </div>
+
+          <fieldset class="prep-list">
+            <legend class="visually-hidden">Чек-лист подготовки к установке Windows</legend>
+            <label class="prep-item">
+              <input type="checkbox" data-prep>
+              <span class="prep-box" aria-hidden="true"></span>
+              <span class="prep-body">
+                <strong>Знаю, какая версия Windows нужна</strong>
+                <small>Windows 10 или 11 — или хочу выбрать вместе с куратором.</small>
+                <span class="prep-hint"><b>Как выбрать</b>Windows 11 — для новых ПК и ноутбуков, Windows 10 — если важна привычная среда или железо постарше.</span>
+              </span>
+            </label>
+            <label class="prep-item">
+              <input type="checkbox" data-prep>
+              <span class="prep-box" aria-hidden="true"></span>
+              <span class="prep-body">
+                <strong>Важные файлы уже скопированы</strong>
+                <small>На внешний диск или в облако — не на тот же раздел, где стоит система.</small>
+                <span class="prep-hint"><b>Нюанс</b>Папки «Рабочий стол» и «Документы» тоже лежат на системном диске и при чистой установке пропадут вместе с ним.</span>
+              </span>
+            </label>
+            <label class="prep-item">
+              <input type="checkbox" data-prep>
+              <span class="prep-box" aria-hidden="true"></span>
+              <span class="prep-body">
+                <strong>Есть флешка от 8 ГБ</strong>
+                <small>Лучше 16 ГБ: поместятся образ, драйверы и полезные программы.</small>
+                <span class="prep-hint"><b>Лайфхак</b>Всё содержимое флешки при записи образа сотрётся — берите ту, которую не жалко.</span>
+              </span>
+            </label>
+            <label class="prep-item">
+              <input type="checkbox" data-prep>
+              <span class="prep-box" aria-hidden="true"></span>
+              <span class="prep-body">
+                <strong>Знаю модель компьютера или ноутбука</strong>
+                <small>Она пригодится для драйверов и точной инструкции по BIOS.</small>
+                <span class="prep-hint"><b>Где найти</b>Посмотрите наклейку на корпусе или откройте «Сведения о системе» — модель указана там.</span>
+              </span>
+            </label>
+            <label class="prep-item">
+              <input type="checkbox" data-prep>
+              <span class="prep-box" aria-hidden="true"></span>
+              <span class="prep-body">
+                <strong>Есть 60–90 минут без спешки</strong>
+                <small>При необходимости программу можно разделить на два занятия.</small>
+                <span class="prep-hint"><b>Почему важно</b>Спешка — главная причина ошибок при разметке диска. Лучше спокойно и с запасом времени.</span>
+              </span>
+            </label>
+            <label class="prep-item">
+              <input type="checkbox" data-prep>
+              <span class="prep-box" aria-hidden="true"></span>
+              <span class="prep-body">
+                <strong>Есть доступ к интернету</strong>
+                <small>Понадобится для загрузки образа, драйверов и обновлений.</small>
+                <span class="prep-hint"><b>Что учесть</b>Запаситесь паролем от Wi-Fi и запасом трафика — образ и обновления весят несколько гигабайт.</span>
+              </span>
+            </label>
+          </fieldset>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= FAQ ================= -->
     <section class="section section--tint" id="faq">
       <div class="container">
-        <div class="section-head section-head--center">
+        <div class="section-head section-head--center" data-reveal>
           <p class="eyebrow">Вопросы</p>
           <h2>Частые вопросы</h2>
           <p class="lead">Если своего вопроса не нашли — напишите в Telegram, отвечу лично.</p>
         </div>
 
-        <div class="faq">
+        <div class="faq" data-reveal>
           <details>
             <summary>Пропадут ли мои файлы при установке Windows?</summary>
             <p>При чистой установке с форматированием раздела — да, файлы на нём удаляются. При обновлении поверх системы данные обычно сохраняются, но резервная копия всё равно нужна: любой сбой может стоить данных.</p>
@@ -525,29 +581,92 @@
     <!-- ================= CONTACT ================= -->
     <section class="section" id="contact">
       <div class="container">
-        <div class="contact-card">
+        <div class="contact-card" data-reveal>
           <div class="contact-glow" aria-hidden="true"></div>
           <div class="contact-copy">
             <p class="eyebrow eyebrow--light">Запись</p>
             <h2>Готовы установить Windows по-человечески?</h2>
-            <p>
-              Напишите в Telegram: укажите модель компьютера или ноутбука и какую версию
-              Windows хотите поставить. Я подскажу, что подготовить, и предложу удобное время.
+            <p class="contact-lead">
+              Соберите короткое сообщение — откроется Telegram с уже готовым текстом.
+              Или напишите напрямую: <strong>@Metaamfik</strong>.
             </p>
-            <a class="btn btn--light" href="https://t.me/Metaamfik" target="_blank" rel="noopener">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.8-8c.4-.3-.1-.5-.6-.2L6.8 12.9l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.8-.3 1.5.2 1.2 1.5z"/>
-              </svg>
-              @Metaamfik
-            </a>
-            <p class="contact-note">Обычно отвечаю в течение дня.</p>
+
+            <form class="booking-form" id="booking-form" novalidate>
+              <fieldset class="booking-group">
+                <legend>Какая версия Windows?</legend>
+                <div class="choice-row">
+                  <label class="choice">
+                    <input type="radio" name="winver" value="Windows 11" checked>
+                    <span>Windows 11</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="winver" value="Windows 10">
+                    <span>Windows 10</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="winver" value="Ещё не решил(а)">
+                    <span>Ещё не решил(а)</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="booking-group">
+                <legend>Формат встречи</legend>
+                <div class="choice-row">
+                  <label class="choice">
+                    <input type="radio" name="wformat" value="онлайн" checked>
+                    <span>Онлайн</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="wformat" value="офлайн">
+                    <span>Офлайн</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="wformat" value="обсудим">
+                    <span>Обсудим</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="booking-fields">
+                <label class="field">
+                  <span>Модель компьютера или ноутбука <em>необязательно</em></span>
+                  <input type="text" id="booking-device" name="device" maxlength="80" placeholder="Например: Lenovo IdeaPad 3" autocomplete="off">
+                </label>
+                <label class="field">
+                  <span>Удобное время или вопрос <em>необязательно</em></span>
+                  <input type="text" id="booking-note" name="note" maxlength="160" placeholder="Например: в субботу после 14:00" autocomplete="off">
+                </label>
+              </div>
+            </form>
           </div>
-          <ul class="contact-list">
-            <li><span>Название</span><strong>Windows с нуля</strong></li>
-            <li><span>Тема</span><strong>Установка Windows 10 и 11</strong></li>
-            <li><span>Аудитория</span><strong>16–45 лет</strong></li>
-            <li><span>Формат</span><strong>онлайн и офлайн</strong></li>
-          </ul>
+
+          <aside class="booking-side" aria-label="Сообщение для Telegram">
+            <p class="booking-side-label">Сообщение в Telegram</p>
+            <div class="message-preview" id="booking-preview" aria-live="polite">Здравствуйте! Хочу записаться на консультацию «Установка Windows с нуля».
+Версия: Windows 11.
+Формат: онлайн.</div>
+            <div class="booking-actions">
+              <a class="btn btn--light" id="booking-send" href="https://t.me/Metaamfik" target="_blank" rel="noopener">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.8-8c.4-.3-.1-.5-.6-.2L6.8 12.9l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.8-.3 1.5.2 1.2 1.5z"/>
+                </svg>
+                Открыть Telegram
+              </a>
+              <button class="btn btn--glass" type="button" id="booking-copy">Скопировать текст</button>
+            </div>
+            <p class="copy-status" id="booking-status" role="status" aria-live="polite"></p>
+
+            <ol class="booking-steps">
+              <li><span>1</span><p>Соберите сообщение и откройте Telegram.</p></li>
+              <li><span>2</span><p>Согласуем время и формат встречи.</p></li>
+              <li><span>3</span><p>Встреча 60–90 минут и памятка после.</p></li>
+            </ol>
+            <p class="contact-note">
+              Обычно отвечаю в течение дня. Написать напрямую:
+              <a href="https://t.me/Metaamfik" target="_blank" rel="noopener">@Metaamfik</a>.
+            </p>
+          </aside>
         </div>
       </div>
     </section>
@@ -563,10 +682,17 @@
         <a href="#about">Обо мне</a>
         <a href="#consult">Консультация</a>
         <a href="#cycles">Программа</a>
+        <a href="#checklist">Подготовка</a>
         <a href="#faq">Вопросы</a>
         <a href="https://t.me/Metaamfik" target="_blank" rel="noopener">Telegram</a>
       </nav>
     </div>
   </footer>
+
+  <a class="fab" id="fab" href="https://t.me/Metaamfik" target="_blank" rel="noopener" aria-label="Написать в Telegram @Metaamfik" hidden>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.8-8c.4-.3-.1-.5-.6-.2L6.8 12.9l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.8-.3 1.5.2 1.2 1.5z"/>
+    </svg>
+  </a>
 </body>
 </html>
